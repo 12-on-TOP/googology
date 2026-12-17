@@ -20,3 +20,9 @@ stegert's \upsilon^2 is [P_(1,0,0,0)] is uncountable version of C(\Omega_2^^4,0)
 stegert's \varepsilon_\upsilon+1 is [P_(1;0)] is uncountable version of C(\Omega_3,0) in TON
 
 If a function were made using Fast Growing Hierarchy such that u(f_psi(n) (10)) = n, u(Loader's Number) could come close to the limit of stegert's second psi
+
+(m,n)-indescribable cardinals are pi^m+1_n indescribable
+(1,0,0)-indescribable cardinals are (m,n)-indescribable for all m and n
+κ is (1,0,1)-indescribable iff κ is (1,0,0)-indescribable and, for every formula φ, every A ⊆ V_κ and every λ > κ, if (V_{κ+λ}, ∈, A) ⊨ φ(κ, A), then there are α < κ and λ' > α with (V_{α+λ'}, ∈, A ∩ V_α) ⊨ φ(α, A ∩ V_α).
+you can have reflection for (2,0,0), (1,0,0,0) and even (1;0) (1:0) and beyond
+if the separator is powerful: ((0)) indescribable is (1,0) indescribable, ((2)) indescribable is (1;;0) indescribable cardinal and then ((1,0)) ((((0)))) and then the limit of that. This possible comes close to subtlety
