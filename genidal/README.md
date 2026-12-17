@@ -18,7 +18,7 @@ G_n is the n+1th absolute infinity
 G_n is the absolute n infinity in fictional googology
 
 We can extend n by doing this:
-Create a well ordering that starts with the class Or and then G_0, G_1, G_n,...
+Create a well ordering that starts with the well-ordered elements in class Or and then G_0, G_1, G_n,...
 Create a ranking to compare each object. (we'll use < and > for now)
 G_0+1 is the object {G_0 union "some unique object"}
 G_0+2,... G_0 * 2
@@ -40,3 +40,12 @@ So absolutely everything is H[G_0]
 Even better:
 define the sequence of universes that are fixed point a=U_a or H[a]
 Absolute Everything is the first genidal that is not part of that sequence
+
+An inaccessible genidal is a genidal F that cannot be expressed as the supremum of a set of smaller genidals whose order type is less than G., a genidal and a limit of G_n (equal to G_F)
+An pi^m_n indescribable genidal is similar to the cardinal version but V_k must be some genidal rank. 
+
+Due to some weak analysis, I have found some of my fictional googology entries similar to those of others (due to weak definitions, my entries are way stronger than stated)
+Ω(1,0) is Ω xX Ω - originally Indescribable Infinity
+Ω(1;0) is |Ω xX Ω| xX Ω - originally Eneternity
+Ω(1;;0) is .|Ω xX Ω|. xX Ω - Originally Triternity
+Ω(~least pi^1_7 indescribable cardinal~) - Never?
